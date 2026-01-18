@@ -1,0 +1,687 @@
+<!-- =========================
+COOL Intimate Wash | FULL Landing Page (RTL, Mobile-first)
+HTML + CSS + (Tiny JS for swapping thumbs)
+طلباتك:
+- Swap images & description places ✅
+- Swap thumbnails into main image ✅ (via tiny JS)
+- Remove "اطلبي الآن" buttons ✅
+- WhatsApp number updated ✅ (01050110934)
+========================= -->
+
+<section class="ciwLP" dir="rtl" aria-label="Cool Intimate Wash Landing">
+
+  <!-- TOP STRIP -->
+  <div class="ciwTop">
+    <span class="ciwDot"></span>
+    <span><b>NEW</b> • غسول يومي للمناطق الحساسة • <b>pH Balanced</b> • 215ml</span>
+  </div>
+
+  <!-- HERO -->
+  <header class="ciwHero" id="top">
+    <div class="ciwGrid">
+
+      <!-- ✅ MEDIA FIRST (Swapped) -->
+      <div class="ciwMedia" aria-label="صور المنتج">
+        <div class="pGallery">
+          <figure class="pMain">
+            <!-- ✅ MAIN IMAGE (will be swapped) -->
+            <img id="ciwMainImg"
+                 src="https://i.postimg.cc/0yztgGqP/cool_intimate_wash_everyday_care_215ml.jpg"
+                 alt="Cool Intimate Wash - صورة رئيسية">
+            <figcaption>Cool Intimate Wash • 215ml • pH Balanced</figcaption>
+          </figure>
+
+          <div class="pThumbs" aria-label="صور إضافية">
+            <!-- ✅ THUMBS (click -> swap into main image) -->
+            <button class="pTh isActive" type="button" data-src="https://i.postimg.cc/0yztgGqP/cool_intimate_wash_everyday_care_215ml.jpg" aria-label="صورة 1">
+              <img src="https://i.postimg.cc/0yztgGqP/cool_intimate_wash_everyday_care_215ml.jpg" alt="صورة 1">
+            </button>
+
+            <button class="pTh" type="button" data-src="https://i.postimg.cc/nhXd8Kt8/61p_Uruh_Pkv_L_AC_UF350_350_QL80.jpg" aria-label="صورة 2">
+              <img src="https://i.postimg.cc/nhXd8Kt8/61p_Uruh_Pkv_L_AC_UF350_350_QL80.jpg" alt="صورة 2">
+            </button>
+
+            <button class="pTh" type="button" data-src="https://i.postimg.cc/cLvDq7Nd/80a8cff8_89db_4503_92d7_f9d1f64a1a4a.avif" aria-label="صورة 3">
+              <img src="https://i.postimg.cc/cLvDq7Nd/80a8cff8_89db_4503_92d7_f9d1f64a1a4a.avif" alt="صورة 3">
+            </button>
+
+            <button class="pTh" type="button" data-src="https://i.postimg.cc/nhXd8Ktf/813b50f7_279f_4fa0_b94e_a83eebf1f199_thumbnail_770x770_70.jpg" aria-label="صورة 4">
+              <img src="https://i.postimg.cc/nhXd8Ktf/813b50f7_279f_4fa0_b94e_a83eebf1f199_thumbnail_770x770_70.jpg" alt="صورة 4">
+            </button>
+
+            <button class="pTh" type="button" data-src="https://i.postimg.cc/t4sr0dHb/862ef1ec_aa98_4cf6_bfbf_79d94300c8ee_1000x881.webp" aria-label="صورة 5">
+              <img src="https://i.postimg.cc/t4sr0dHb/862ef1ec_aa98_4cf6_bfbf_79d94300c8ee_1000x881.webp" alt="صورة 5">
+            </button>
+
+            <button class="pTh" type="button" data-src="https://i.postimg.cc/K819X7yy/99acfc27_e2c9_47cb_8910_b86e06402655_901.webp" aria-label="صورة 6">
+              <img src="https://i.postimg.cc/K819X7yy/99acfc27_e2c9_47cb_8910_b86e06402655_901.webp" alt="صورة 6">
+            </button>
+
+            <button class="pTh" type="button" data-src="https://i.postimg.cc/T3Kk8jX3/photo_ed309c5b_8f30_4e62_adf9_4b35ce4df081.webp" aria-label="صورة 7">
+              <img src="https://i.postimg.cc/T3Kk8jX3/photo_ed309c5b_8f30_4e62_adf9_4b35ce4df081.webp" alt="صورة 7">
+            </button>
+          </div>
+
+          <div class="mini">
+            اضغطي على أي صورة صغيرة علشان تتبدّل مكان الصورة الكبيرة ✅
+          </div>
+        </div>
+      </div>
+
+      <!-- ✅ TEXT SECOND (Swapped) -->
+      <div class="ciwTxt">
+        <div class="ciwBadge">
+          <span class="ic">🌸</span>
+          <span class="t">Cool Intimate Wash</span>
+          <span class="pill">Moroccan Formula • Everyday Care</span>
+        </div>
+
+        <h1 class="ciwTitle">
+          إحساس <span class="gold">نضافة وفريش</span> طول اليوم…
+          <br>بلُطف وبدون تهيّج ✨
+        </h1>
+
+        <p class="ciwSub">
+          غسول يومي للمناطق الحساسة يساعد على النظافة والانتعاش مع توازن مناسب لـ <b>pH</b>.
+          تركيبة تحتوي على <b>Aker Fassi</b> و<b>Aloe Vera</b> و<b>Licorice</b> و<b>Lactic Acid</b>.
+        </p>
+
+        <!-- OFFER CARD -->
+        <div class="ciwOffer" aria-label="عرض الشراء">
+          <div class="ciwPriceRow">
+            <div class="ciwPrice">
+              <div class="now">السعر الآن: <b>639 ج</b></div>
+              <div class="was">بدل <span>750 ج</span></div>
+            </div>
+            <div class="ciwOff">
+              <div class="lab">خصم</div>
+              <div class="num">15%</div>
+            </div>
+          </div>
+
+          <div class="ciwBullets">
+            <span>✅ pH Balanced</span>
+            <span>✅ لطيف للاستخدام اليومي</span>
+            <span>✅ يساعد على الإحساس بالفريش</span>
+            <span>✅ مكونات مهدّئة</span>
+          </div>
+
+          <!-- ✅ Removed "اطلبي الآن" (kept WhatsApp only) -->
+          <div class="ciwBtns">
+            <a class="btn ghost" href="https://wa.me/201050110934" target="_blank" rel="noopener">استفسار واتساب 💬</a>
+           
+          </div>
+
+          <div class="ciwTrust">
+            <span>🚚 شحن سريع</span>
+            <span>🔒 دفع آمن</span>
+            <span>📦 تغليف محترم</span>
+          </div>
+        </div>
+
+        <div class="ciwNote">
+          *للاستخدام الخارجي فقط. لو في تهيّج/حساسية توقفي واستشيري مختص.
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- WHY -->
+  <section class="sec">
+    <div class="secHead">
+      <h2>ليه “Cool Intimate Wash” اختيار ذكي؟</h2>
+      <p>طمأنة + وضوح + فايدة… ده اللي بيقفل البيع 👇</p>
+    </div>
+
+    <div class="grid3">
+      <div class="card">
+        <div class="ico">🧴</div>
+        <h3>لطيف يوميًا</h3>
+        <p>مناسب لروتين النظافة اليومي بإحساس مريح.</p>
+      </div>
+      <div class="card">
+        <div class="ico">⚖️</div>
+        <h3>pH Balanced</h3>
+        <p>يساعد على الحفاظ على التوازن المناسب للمناطق الحساسة.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🌿</div>
+        <h3>مكونات مهدّئة</h3>
+        <p>Aloe Vera + Licorice + Lactic Acid لراحة أفضل.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- INGREDIENTS -->
+  <section class="sec alt">
+    <div class="secHead">
+      <h2>المكونات البارزة (حسب العبوة)</h2>
+      <p>مكتوبة بشكل بسيط وواضح للعميلة.</p>
+    </div>
+
+    <div class="grid3">
+      <div class="card"><h3>🌸 Aker Fassi</h3><p>لمسة مغربية مميزة تساعد على الإحساس بالنظافة والانتعاش.</p></div>
+      <div class="card"><h3>🌿 Aloe Vera</h3><p>مستخلص الألوفيرا معروف بإحساسه المهدّئ واللطيف.</p></div>
+      <div class="card"><h3>🍃 Licorice Extract</h3><p>عرق السوس معروف بأنه لطيف ومناسب لروتين العناية.</p></div>
+      <div class="card"><h3>🧪 Lactic Acid</h3><p>يساعد على دعم التوازن المناسب ويكمّل فكرة الـ pH balanced.</p></div>
+      <div class="card"><h3>⚖️ pH Balanced</h3><p>نقطة طمأنة أساسية لاختيار غسول مناسب للمناطق الحساسة.</p></div>
+      <div class="card"><h3>🧼 Everyday Care</h3><p>مصمم كغسول يومي خارجي لإحساس فريش طول اليوم.</p></div>
+    </div>
+
+
+  </section>
+
+  <!-- ✅ IMPROVED HOW TO USE -->
+  <section class="sec usePro" aria-label="طريقة الاستخدام">
+    <div class="secHead">
+      <h2>طريقة الاستخدام (بشكل صح) ✅</h2>
+      <p>خطوات بسيطة… بس فرقها كبير في الإحساس والراحة.</p>
+    </div>
+
+    <div class="useGrid">
+      <div class="useStep">
+        <div class="n">1</div>
+        <div class="tx">
+          <b>كمية صغيرة</b>
+          <span>خدي نقطة صغيرة على اليد مع شوية مياه.</span>
+        </div>
+      </div>
+
+      <div class="useStep">
+        <div class="n">2</div>
+        <div class="tx">
+          <b>استخدام خارجي بلطف</b>
+          <span>استخدميه خارجيًا فقط وبحركات لطيفة.</span>
+        </div>
+      </div>
+
+      <div class="useStep">
+        <div class="n">3</div>
+        <div class="tx">
+          <b>شطف كويس</b>
+          <span>اشطفي بمياه فاترة لحد ما يروح تمامًا.</span>
+        </div>
+      </div>
+
+      <div class="useStep">
+        <div class="n">4</div>
+        <div class="tx">
+          <b>روتين يومي</b>
+          <span>ممكن يوميًا حسب احتياجك، ولو حسّيتي بجفاف قللي.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="useNote">
+      <b>مهم:</b> للاستخدام الخارجي فقط. لو في تهيّج/حساسية توقفي واستشيري مختص.
+    </div>
+  </section>
+
+  <!-- ✅ 16 REVIEWS -->
+  <section class="sec" aria-label="تقييمات عملاء حقيقيين">
+    <div class="secHead">
+      <h2>  تقييمات عملاء حقيقيين ⭐⭐⭐⭐⭐</h2>
+     
+    </div>
+
+    <div class="reviews16">
+      <figure class="rev"><div class="stars">★★★★★</div><blockquote>“مريح جدًا ولطيف… حسيت بفريش طول اليوم.”</blockquote><figcaption>— سارة</figcaption></figure>
+      <figure class="rev"><div class="stars">★★★★★</div><blockquote>“ريحة خفيفة ونتيجة حلوة… مناسب لروتيني.”</blockquote><figcaption>— منة</figcaption></figure>
+      <figure class="rev"><div class="stars">★★★★☆</div><blockquote>“فرق مع الإحساس بالنظافة… وبستخدمه بانتظام.”</blockquote><figcaption>— هاجر</figcaption></figure>
+      <figure class="rev"><div class="stars">★★★★★</div><blockquote>“لطيف جدًا ومبيعملش شدّ.”</blockquote><figcaption>— مريم</figcaption></figure>
+
+      <figure class="rev"><div class="stars">★★★★★</div><blockquote>“حسيته متوازن ومريح خصوصًا في الصيف.”</blockquote><figcaption>— ندى</figcaption></figure>
+      <figure class="rev"><div class="stars">★★★★☆</div><blockquote>“قوامه لطيف وبيتشطف بسهولة.”</blockquote><figcaption>— إيمان</figcaption></figure>
+      <figure class="rev"><div class="stars">★★★★★</div><blockquote>“من أول أسبوع حسيت براحة أكتر.”</blockquote><figcaption>— آية</figcaption></figure>
+      <figure class="rev"><div class="stars">★★★★★</div><blockquote>“تغليف ممتاز والمنتج وصل سليم.”</blockquote><figcaption>— شيماء</figcaption></figure>
+
+      <figure class="rev"><div class="stars">★★★★☆</div><blockquote>“مناسب للاستخدام اليومي ومش تقيل.”</blockquote><figcaption>— رانيا</figcaption></figure>
+      <figure class="rev"><div class="stars">★★★★★</div><blockquote>“بقيت واثقة أكتر من اختيار الغسول المناسب.”</blockquote><figcaption>— هبة</figcaption></figure>
+      <figure class="rev"><div class="stars">★★★★★</div><blockquote>“حلو جدًا والإحساس فريش فعلًا.”</blockquote><figcaption>— نور</figcaption></figure>
+      <figure class="rev"><div class="stars">★★★★☆</div><blockquote>“لطيف… وبستخدمه مع روتين بسيط.”</blockquote><figcaption>— دعاء</figcaption></figure>
+
+      <figure class="rev"><div class="stars">★★★★★</div><blockquote>“مناسب لي ومريح… وده أهم حاجة.”</blockquote><figcaption>— أميرة</figcaption></figure>
+      <figure class="rev"><div class="stars">★★★★★</div><blockquote>“خدمة سريعة والواتساب رد بسرعة.”</blockquote><figcaption>— سمر</figcaption></figure>
+      <figure class="rev"><div class="stars">★★★★☆</div><blockquote>“سعره كويس مقابل الجودة.”</blockquote><figcaption>— علا</figcaption></figure>
+      <figure class="rev"><div class="stars">★★★★★</div><blockquote>“المنتج لطيف جدًا ومرتاحاله.”</blockquote><figcaption>— ياسمين</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- WHY BUY FROM US -->
+  <section class="sec alt" aria-label="ليه تشتري من متجرنا">
+    <div class="secHead">
+      <h2>ليه تشتري من متجرنا؟ 💎</h2>
+      <p>إحنا بنهتم بالتجربة من أول اختيار المنتج لحد ما توصلي له.</p>
+    </div>
+
+    <div class="whyGrid">
+      <div class="whyCard"><div class="ic">✅</div><h3>منتج أصلي</h3><p>بنراجع الطلب قبل الشحن علشان يوصل لك مظبوط.</p></div>
+      <div class="whyCard"><div class="ic">🚚</div><h3>شحن سريع</h3><p>توصيل سريع لمعظم المحافظات (حسب شركة الشحن).</p></div>
+      <div class="whyCard"><div class="ic">📦</div><h3>تغليف محترم</h3><p>تغليف آمن يحافظ على المنتج ويوصل بشكل شيك.</p></div>
+      <div class="whyCard"><div class="ic">💬</div><h3>دعم واتساب</h3><p>اسألي أي سؤال قبل الطلب… بنرد بسرعة.</p></div>
+      <div class="whyCard"><div class="ic">🔒</div><h3>دفع آمن</h3><p>طرق دفع مناسبة + تأكيد الطلب فورًا.</p></div>
+      <div class="whyCard"><div class="ic">⭐</div><h3>ثقة العملاء</h3><p>تقييمات وتجارب حقيقية بتسهّل قرارك.</p></div>
+    </div>
+
+    <div class="ctaStrip">
+      <div>
+        <b>عايز/عايزة تسأل قبل ما تقرّر؟</b>
+        <span>واتساب جاهز… ونساعدك بسرعة.</span>
+      </div>
+      <a class="btn ghost" href="https://wa.me/201050110934" target="_blank" rel="noopener">واتساب 💬</a>
+    </div>
+  </section>
+
+  <!-- ✅ 16 FAQ -->
+  <section class="sec" aria-label="أسئلة شائعة" id="faq">
+    <div class="secHead">
+      <h2> أسئلة شائعة ‼️</h2>
+      <p>كل الأسئلة اللي بتتكرر… عشان قرارك يبقى سهل.</p>
+    </div>
+
+    <div class="faqGrid">
+      <details><summary><span>هل ينفع استخدامه يوميًا؟</span><span class="chev">⌄</span></summary><div class="ans">أيوه، للاستخدام اليومي، ولو حصل جفاف قللي الاستخدام واستشيري مختص.</div></details>
+      <details><summary><span>هل هو pH Balanced؟</span><span class="chev">⌄</span></summary><div class="ans">نعم، وده من أهم نقاط الأمان والطمأنة للمناطق الحساسة.</div></details>
+      <details><summary><span>هل للاستخدام الداخلي؟</span><span class="chev">⌄</span></summary><div class="ans">لا، للاستخدام الخارجي فقط.</div></details>
+      <details><summary><span>مناسب للحساسية؟</span><span class="chev">⌄</span></summary><div class="ans">لو بشرتك حساسة جدًا اعملي اختبار على جزء صغير الأول.</div></details>
+
+      <details><summary><span>أستخدمه قد إيه في المرة؟</span><span class="chev">⌄</span></summary><div class="ans">كمية صغيرة جدًا كفاية.</div></details>
+      <details><summary><span>هل مناسب بعد التمرين/الحر؟</span><span class="chev">⌄</span></summary><div class="ans">مناسب لأنه يعطي إحساس فريش، لكن خارجي فقط.</div></details>
+      <details><summary><span>هل ينفع مع الحمل؟</span><span class="chev">⌄</span></summary><div class="ans">لو عندك حساسية/تغيّرات قوية يفضل استشارة مختص.</div></details>
+      <details><summary><span>هل ينفع بعد الولادة؟</span><span class="chev">⌄</span></summary><div class="ans">حسب الحالة، لو في تهيّج قوي استشيري مختص.</div></details>
+
+      <details><summary><span>هل ينفع للبنات الصغيرين؟</span><span class="chev">⌄</span></summary><div class="ans">يفضل استشارة مختص حسب السن والحالة.</div></details>
+      <details><summary><span>هل محتاج مرطب بعده؟</span><span class="chev">⌄</span></summary><div class="ans">عادة لا، لكن لو حصل جفاف قللي الاستخدام.</div></details>
+      <details><summary><span>امتى يبان الإحساس بالنتيجة؟</span><span class="chev">⌄</span></summary><div class="ans">الإحساس بالفريش من أول استخدام، والراحة بتزيد مع الروتين.</div></details>
+      <details><summary><span>هل الرائحة قوية؟</span><span class="chev">⌄</span></summary><div class="ans">الرائحة غالبًا خفيفة ومناسبة للاستخدام اليومي.</div></details>
+
+      <details><summary><span>هل مناسب للجلد الجاف جدًا؟</span><span class="chev">⌄</span></summary><div class="ans">لو جفاف شديد، استخدميه أقل وراقبي الإحساس.</div></details>
+      <details><summary><span>هل ينفع مرتين يوميًا؟</span><span class="chev">⌄</span></summary><div class="ans">ممكن حسب الاحتياج، ولو حسّيتي بجفاف قللي.</div></details>
+      <details><summary><span>هل ينفع مع روتين عناية تاني؟</span><span class="chev">⌄</span></summary><div class="ans">نعم، أهم حاجة الالتزام بأنه خارجي فقط.</div></details>
+      <details><summary><span>لو حصل تهيّج أعمل إيه؟</span><span class="chev">⌄</span></summary><div class="ans">وقفي استخدامه فورًا واستشيري مختص لو استمرّ التهيّج.</div></details>
+    </div>
+  </section>
+
+  <!-- FINAL CTA (Removed "اطلبي الآن") -->
+  <section class="ciwFinal" aria-label="التواصل">
+    <div class="finalBox">
+      <h2>عايزة تسألى قبل القرار؟ 🌸</h2>
+      <p>ابعتيلنا على الواتساب ونساعدك فورًا.</p>
+
+      <div class="btnRow">
+        <a class="btn ghost" href="https://wa.me/201050110934" target="_blank" rel="noopener">واتساب 💬</a>
+  </section>
+
+ 
+
+  <!-- STYLES -->
+  <style>
+    /* ===== your original CSS (unchanged) + tiny additions for button thumbs ===== */
+
+    .ciwLP{
+      --text:#F7F7FB;
+      --muted:rgba(247,247,251,.72);
+      --stroke:rgba(255,255,255,.12);
+      --shadow:0 18px 60px rgba(0,0,0,.45);
+      --brand:#E11D48;
+      --brand2:#F43F5E;
+      --gold:#FCD34D;
+
+      font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;
+      background:
+        radial-gradient(1200px 620px at 92% 0%, rgba(244,63,94,.22), transparent 60%),
+        radial-gradient(900px 520px at 10% 10%, rgba(225,29,72,.16), transparent 55%),
+        linear-gradient(180deg,#050714 0%, #070A12 55%, #050714 100%);
+      color:var(--text);
+      padding:14px 12px 26px;
+      border-radius:18px;
+      overflow:hidden;
+      line-height:1.65;
+      position:relative;
+    }
+    .ciwLP *{box-sizing:border-box}
+
+    .ciwTop{
+      display:flex; align-items:center; gap:10px;
+      background:rgba(255,255,255,.06);
+      border:1px solid var(--stroke);
+      padding:10px 12px;
+      border-radius:14px;
+      margin:0 auto 12px;
+      max-width:1100px;
+      box-shadow:var(--shadow);
+      font-size:13px;
+    }
+    .ciwDot{
+      width:9px;height:9px;border-radius:50%;
+      background:linear-gradient(180deg,var(--brand2),var(--brand));
+      box-shadow:0 0 0 3px rgba(244,63,94,.15);
+      flex:0 0 auto;
+    }
+
+    .ciwHero{max-width:1100px;margin:0 auto 14px;}
+    .ciwGrid{
+      display:grid;
+      grid-template-columns:.95fr 1.05fr;
+      gap:14px;
+      align-items:stretch;
+    }
+
+    .ciwBadge{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:8px 0 10px;}
+    .ciwBadge .ic{
+      width:40px;height:40px;border-radius:14px;display:grid;place-items:center;
+      background:rgba(255,255,255,.07);border:1px solid var(--stroke);
+      box-shadow:0 16px 40px rgba(0,0,0,.35);font-size:18px;
+    }
+    .ciwBadge .t{
+      font-weight:900;letter-spacing:.2px;
+      background:linear-gradient(180deg,#fff 0%, rgba(255,255,255,.82) 100%);
+      -webkit-background-clip:text;background-clip:text;color:transparent;
+      font-size:16px;
+    }
+    .ciwBadge .pill{
+      padding:7px 10px;border-radius:999px;background:rgba(255,255,255,.06);
+      border:1px solid var(--stroke);font-size:12px;color:rgba(255,255,255,.86);
+    }
+
+    .ciwTitle{margin:0 0 10px;font-size:26px;line-height:1.18;font-weight:950;letter-spacing:.2px;}
+    .ciwTitle .gold{color:#fff;text-shadow:0 0 2px rgba(252,211,77,.55),0 0 10px rgba(252,211,77,.25),0 12px 28px rgba(0,0,0,.55);}
+    .ciwSub{margin:0 0 12px;color:var(--muted);font-size:14px;}
+
+    .ciwOffer{
+      background:linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.04));
+      border:1px solid var(--stroke);
+      border-radius:18px;
+      padding:12px;
+      box-shadow:var(--shadow);
+      position:relative;
+      overflow:hidden;
+    }
+    .ciwOffer:before{
+      content:"";position:absolute;inset:-2px;
+      background:radial-gradient(420px 220px at 80% 20%, rgba(244,63,94,.22), transparent 60%);
+      pointer-events:none;
+    }
+    .ciwPriceRow{display:flex;justify-content:space-between;align-items:stretch;gap:10px;position:relative;}
+    .ciwPrice .now{font-size:15px}
+    .ciwPrice .now b{font-size:20px}
+    .ciwPrice .was{margin-top:2px;font-size:12px;color:rgba(255,255,255,.65)}
+    .ciwPrice .was span{text-decoration:line-through;opacity:.95}
+
+    .ciwOff{
+      min-width:82px;border-radius:16px;padding:8px 10px;text-align:center;
+      background:linear-gradient(180deg, rgba(244,63,94,.22), rgba(244,63,94,.12));
+      border:1px solid rgba(244,63,94,.35);
+    }
+    .ciwOff .lab{font-size:12px;color:rgba(255,255,255,.86)}
+    .ciwOff .num{font-size:18px;font-weight:950}
+
+    .ciwBullets{margin:10px 0 10px;display:flex;flex-wrap:wrap;gap:8px;position:relative;}
+    .ciwBullets span{
+      background:rgba(255,255,255,.06);
+      border:1px solid var(--stroke);
+      border-radius:999px;
+      padding:7px 10px;
+      font-size:12px;
+      color:rgba(255,255,255,.88);
+    }
+
+    .ciwBtns{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:relative;}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;text-decoration:none;
+      border-radius:14px;padding:12px 12px;font-weight:900;letter-spacing:.2px;
+      border:1px solid transparent;transition:transform .15s ease;user-select:none;white-space:nowrap;
+    }
+    .btn:active{transform:scale(.98)}
+    .btn.primary{background:linear-gradient(180deg,var(--brand2),var(--brand));color:#fff;box-shadow:0 14px 34px rgba(244,63,94,.22);}
+    .btn.ghost{background:rgba(255,255,255,.06);border-color:var(--stroke);color:#fff;}
+
+    .ciwTrust{margin-top:10px;display:flex;gap:10px;flex-wrap:wrap;color:rgba(255,255,255,.78);font-size:12px;position:relative;}
+    .ciwTrust span{padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid var(--stroke);}
+
+    .ciwNote{
+      margin-top:10px;color:rgba(255,255,255,.62);font-size:12px;
+      padding:10px 12px;border-radius:14px;border:1px dashed rgba(255,255,255,.18);
+      background:rgba(255,255,255,.03);max-width:560px;
+    }
+
+    /* GALLERY */
+    .pGallery{
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:18px;
+      padding:12px;
+      box-shadow:0 18px 60px rgba(0,0,0,.35);
+      height:100%;
+    }
+    .pMain{margin:0;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.12);background:#fff;}
+    .pMain img{width:100%;display:block;max-height:520px;object-fit:contain;background:#fff;}
+    .pMain figcaption{
+      padding:10px 12px;font-size:12px;color:rgba(255,255,255,.82);
+      background:rgba(0,0,0,.28);border-top:1px solid rgba(255,255,255,.10);
+    }
+    .pThumbs{margin-top:10px;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;}
+
+    /* ✅ change thumbs from <a> to <button> (same look) */
+    .pTh{
+      appearance:none;
+      border:1px solid rgba(255,255,255,.12);
+      background:rgba(255,255,255,.04);
+      padding:0;
+      border-radius:14px;
+      overflow:hidden;
+      cursor:pointer;
+      text-decoration:none;
+      display:block;
+      position:relative;
+    }
+    .pTh img{width:100%;height:76px;object-fit:cover;display:block;background:#fff;}
+    .pTh.isActive{outline:2px solid rgba(244,63,94,.55); box-shadow:0 0 0 3px rgba(244,63,94,.14);}
+    .pTh:active{transform:scale(.99)}
+
+    .mini{
+      margin-top:10px;font-size:12px;color:rgba(255,255,255,.62);
+      border:1px dashed rgba(255,255,255,.18);background:rgba(255,255,255,.03);
+      padding:10px 12px;border-radius:14px;
+    }
+
+    /* SECTIONS */
+    .sec{max-width:1100px;margin:14px auto 0;padding:14px 0;}
+    .sec.alt{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.10);border-radius:18px;padding:16px 12px;}
+    .secHead h2{margin:0 0 6px;font-size:18px}
+    .secHead p{margin:0 0 12px;color:rgba(255,255,255,.72);font-size:13px}
+
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+    .card{
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:16px;
+      padding:12px;
+      box-shadow:0 16px 45px rgba(0,0,0,.25);
+    }
+    .card .ico{font-size:18px;margin-bottom:6px}
+    .card h3{margin:0 0 6px;font-size:14px}
+    .card p{margin:0;color:rgba(255,255,255,.75);font-size:13px;line-height:1.7}
+
+    .ctaStrip{
+      margin-top:12px;
+      display:flex;align-items:center;justify-content:space-between;gap:10px;
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:16px;
+      padding:12px;
+    }
+    .ctaStrip b{display:block}
+    .ctaStrip span{display:block;color:rgba(255,255,255,.72);font-size:12px}
+
+    /* ✅ USE PRO */
+    .usePro{
+      background:linear-gradient(180deg, rgba(244,63,94,.10), rgba(255,255,255,.02));
+      border:1px solid rgba(255,255,255,.10);
+      border-radius:18px;
+      padding:16px 12px;
+    }
+    .useGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;}
+    .useStep{
+      display:flex;gap:10px;align-items:flex-start;
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:16px;
+      padding:12px;
+      box-shadow:0 16px 45px rgba(0,0,0,.20);
+    }
+    .useStep .n{
+      width:42px;height:42px;border-radius:14px;display:grid;place-items:center;
+      background:linear-gradient(180deg,var(--brand2),var(--brand));
+      border:1px solid rgba(255,255,255,.14);
+      font-weight:950;
+    }
+    .useStep .tx b{display:block;font-size:14px;margin-bottom:4px}
+    .useStep .tx span{display:block;color:rgba(255,255,255,.76);font-size:13px;line-height:1.7}
+    .useNote{
+      margin-top:10px;
+      padding:12px;border-radius:16px;
+      background:rgba(255,255,255,.04);
+      border:1px dashed rgba(255,255,255,.18);
+      color:rgba(255,255,255,.78);
+      font-size:13px;
+    }
+    .useNote b{color:#fff}
+
+    /* ✅ 16 REVIEWS */
+    .reviews16{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;}
+    .rev{
+      margin:0;background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:16px;padding:12px;
+      box-shadow:0 16px 45px rgba(0,0,0,.22);
+    }
+    .stars{font-weight:900;letter-spacing:1px;color:var(--gold);margin-bottom:6px;}
+    .rev blockquote{margin:0;color:rgba(255,255,255,.84);font-size:13px;line-height:1.7;}
+    .rev figcaption{margin-top:10px;color:rgba(255,255,255,.65);font-size:12px;}
+
+    /* WHY BUY */
+    .whyGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+    .whyCard{
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:16px;
+      padding:12px;
+      box-shadow:0 14px 40px rgba(0,0,0,.22);
+    }
+    .whyCard .ic{
+      width:42px;height:42px;border-radius:14px;display:grid;place-items:center;
+      background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+      margin-bottom:8px;font-size:18px;
+    }
+    .whyCard h3{margin:0 0 6px;font-size:14px}
+    .whyCard p{margin:0;color:rgba(255,255,255,.75);font-size:13px;line-height:1.7}
+
+    /* ✅ FAQ GRID */
+    .faqGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;}
+    .faqGrid details{
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:16px;
+      padding:10px 12px;
+      box-shadow:0 14px 40px rgba(0,0,0,.20);
+      overflow:hidden;
+    }
+    .faqGrid summary{
+      cursor:pointer;list-style:none;
+      display:flex;align-items:center;justify-content:space-between;gap:10px;
+      font-weight:900;font-size:13px;
+    }
+    .faqGrid summary::-webkit-details-marker{display:none}
+    .chev{
+      width:34px;height:26px;border-radius:999px;display:grid;place-items:center;
+      background:rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.12);
+      color:rgba(255,255,255,.86);
+      transition:transform .2s ease;
+      flex:0 0 auto;
+    }
+    details[open] .chev{transform:rotate(180deg)}
+    .ans{
+      margin-top:10px;
+      color:rgba(255,255,255,.76);
+      font-size:13px;
+      border-top:1px solid rgba(255,255,255,.10);
+      padding-top:10px;
+      line-height:1.8;
+    }
+
+    /* FINAL */
+    .ciwFinal{max-width:1100px;margin:14px auto 0;padding:14px 0 6px;}
+    .finalBox{
+      background:linear-gradient(180deg, rgba(244,63,94,.16), rgba(255,255,255,.03));
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:18px;
+      padding:16px 12px;
+      box-shadow:var(--shadow);
+      text-align:center;
+    }
+    .finalBox h2{margin:0 0 6px}
+    .finalBox p{margin:0 0 12px;color:rgba(255,255,255,.78);font-size:13px}
+    .btnRow{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:520px;margin:0 auto}
+    .toTop{
+      display:inline-block;margin-top:12px;
+      color:rgba(255,255,255,.82);text-decoration:none;font-weight:900;
+      background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+      padding:10px 12px;border-radius:14px;
+    }
+
+    /* FLOAT WA */
+    .ciwWA{
+      position:fixed;right:14px;bottom:14px;z-index:9999;
+      display:flex;gap:10px;align-items:center;text-decoration:none;color:#fff;
+      background:linear-gradient(180deg,var(--brand2),var(--brand));
+      padding:12px 14px;border-radius:999px;
+      box-shadow:0 20px 55px rgba(0,0,0,.35);
+      border:1px solid rgba(255,255,255,.14);
+    }
+    .ciwWA .waI{font-size:18px}
+    .ciwWA .waT{font-weight:950}
+
+    /* RESPONSIVE */
+    @media (max-width:980px){
+      .ciwGrid{grid-template-columns:1fr;}
+      .ciwTitle{font-size:24px}
+      .grid3,.whyGrid{grid-template-columns:1fr;}
+      .reviews16{grid-template-columns:repeat(2,1fr);}
+      .faqGrid{grid-template-columns:1fr;}
+      .ctaStrip{flex-direction:column;text-align:center}
+      .useGrid{grid-template-columns:1fr;}
+    }
+    @media (max-width:520px){
+      .ciwTitle{font-size:22px}
+      .ciwBtns{grid-template-columns:1fr}
+      .btnRow{grid-template-columns:1fr}
+      .pTh img{height:62px}
+      .reviews16{grid-template-columns:1fr;}
+      .ciwWA .waT{display:none}
+    }
+  </style>
+
+  <!-- ✅ Tiny JS: swap thumb image into main (EasyOrders friendly) -->
+  <script>
+    (function(){
+      const main = document.getElementById('ciwMainImg');
+      if(!main) return;
+
+      const thumbs = document.querySelectorAll('.ciwLP .pTh[data-src]');
+      thumbs.forEach(btn=>{
+        btn.addEventListener('click', ()=>{
+          const src = btn.getAttribute('data-src');
+          if(!src) return;
+          main.src = src;
+
+          thumbs.forEach(x=>x.classList.remove('isActive'));
+          btn.classList.add('isActive');
+        });
+      });
+    })();
+  </script>
+
+</section>
